@@ -2,7 +2,7 @@
 
 <img src="./assets/header.gif" alt="seleneveil" width="100%" />
 
-# vitacids
+# seleneveil
 
 **Security Engineering · AI & AppSec Tooling · Native macOS Apps**
 
