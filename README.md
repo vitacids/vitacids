@@ -37,7 +37,7 @@ focus:
     - Native macOS security & developer utilities (Swift, SwiftUI)
     - Secure full-stack web apps (TypeScript, React, Node.js, SQL)
 
-off_the_clock: [gaming, anime, building & breaking labs]
+off_the_clock: [gaming,watching anime, reading manga/manhwa, building & breaking labs]
 ```
 
 ---
