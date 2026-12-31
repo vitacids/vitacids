@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.jpg" alt="vitacids" width="100%" />
+<img src="./assets/header.gif" alt="vitacids" width="100%" />
 
 # vitacids
 
